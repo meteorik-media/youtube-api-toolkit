@@ -1,0 +1,12 @@
+# Credenciales y datos locales: nunca se suben
+api_key.txt
+client_secret.json
+token_*.json
+*.csv
+*.csv.bak
+estado*.json
+extras_estado_*.json
+miniaturas/
+_reportes_raw/
+__pycache__/
+*.pyc
